@@ -33,10 +33,4 @@ The interactive Explore page lets players search and filter Terraria entries, bo
 
 ## Live Link
 
-Not currently deployed. To run it locally, open `index.html` in a browser, or start a server from the project folder:
-
-```bash
-python -m http.server 8080
-```
-
-Then visit `http://localhost:8080`.
+ https://alturaschandlernahir-ai.github.io/TerraTorial/
